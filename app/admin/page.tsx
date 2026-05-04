@@ -941,7 +941,7 @@ export default function AdminPage() {
                   </>
                 )}
                 {detailBooking.status === 'Confirmed' && (
-                  <button onClick={() => { doComplete(detailBooking); setDetailBooking(null) }} className="flex-1 flex items-center justify-center gap-1.5 bg-green-500 text-white py-2.5 rounded-xl text-sm font-semibold hover:bg-green-400 transition-all">
+                  <button onClick={() => { setCompleteTarget(detailBooking); doComplete(); setDetailBooking(null) }} className="flex-1 flex items-center justify-center gap-1.5 bg-green-500 text-white py-2.5 rounded-xl text-sm font-semibold hover:bg-green-400 transition-all">
                     <Trophy size={14} /> Tandai Selesai
                   </button>
                 )}
